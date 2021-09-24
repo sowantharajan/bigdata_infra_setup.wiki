@@ -11,14 +11,18 @@ Follow the below steps to do the Kafka setup in your Windows machine:
 
 **Prerequisite:** Install JAVA 8 SDK
 
-Make sure you installed JAVA 8 SDK on your system by using this command --> java -version 
+Make sure you installed JAVA 8 SDK on your system by using this command --> **`java -version`** 
+
 This above command to know the java version installed on the system.
 
 ## **STEP 1:** Go to Apache Kafka official download page:
 
-(https://kafka.apache.org/downloads) and download the binaries.
+https://kafka.apache.org/downloads --> download the binaries.
+
 We will use “Apache Kafka binaries” for installing Apache Kafka.
+
 Or
+
 Below is the direct link for download Kafka 2.8
 https://archive.apache.org/dist/kafka/2.8.0/kafka_2.12-2.8.0.tgz
 
@@ -37,6 +41,7 @@ Update zookeeper data directory path in “config/zookeeper.Properties” config
  
 
 Update Apache Kafka log file path in “config/server.properties” configuration file.
+
 e.g, Go to config folder in Apache Kafka and edit “server.properties” using any text editor.
  
 ## **STEP 4:**  Start Zookeeper
@@ -47,7 +52,7 @@ Now time to start zookeeper from command prompt. Change your directory to your K
 
 `C:\Users\User\kafka_2.12-2.8.0>.\bin\windows\zookeeper-server-start.bat .\config\zookeeper.properties`
 
-Based on the above command, If the port value=2181 is achieved without any error like above, it means the zookeeper is successfully started. Otherwise, if some other application is bound to 2181, 'address in use' error will be thrown.
+Based on the above command, If the port value=**2181** is achieved without any error like above, it means the zookeeper is successfully started. Otherwise, if some other application is bound to 2181, 'address in use' error will be thrown.
 And make sure zookeeper started successfully like below
  
 ## **STEP 5:**  **Start Apache Kafka**
