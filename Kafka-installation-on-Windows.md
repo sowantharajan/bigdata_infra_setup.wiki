@@ -30,7 +30,7 @@ Create “data” folder and Kafka / Zookeeper directories inside data folder
  
 
  
-**STEP 3:** ##  Change the default configuration value
+## **STEP 3:**  Change the default configuration value
 
 Update zookeeper data directory path in “config/zookeeper.Properties” configuration file.
 
@@ -39,7 +39,7 @@ Update zookeeper data directory path in “config/zookeeper.Properties” config
 Update Apache Kafka log file path in “config/server.properties” configuration file.
 e.g, Go to config folder in Apache Kafka and edit “server.properties” using any text editor.
  
-**STEP 4:**  ## Start Zookeeper
+## **STEP 4:**  Start Zookeeper
 
 Now time to start zookeeper from command prompt. Change your directory to your Kafka binary path and execute zookeeper-server-start.bat command with config/zookeeper.Properties configuration file.
  
@@ -50,7 +50,7 @@ Now time to start zookeeper from command prompt. Change your directory to your K
 Based on the above command, If the port value=2181 is achieved without any error like above, it means the zookeeper is successfully started. Otherwise, if some other application is bound to 2181, 'address in use' error will be thrown.
 And make sure zookeeper started successfully like below
  
-**STEP 5:**  ## **Start Apache Kafka**
+## **STEP 5:**  **Start Apache Kafka**
 
 The zookeeper window should not be closed to work with Kafka. Open another window for running below command to start Kafka server
 Finally, time to start Apache Kafka from command prompt. Run kafka-server-start.bat command with kafka config/server.properties configuration file.
