@@ -1,4 +1,4 @@
-## **1) Kafka Tool (Offset explorer) setup:**
+## **1) Kafka Tool (Offset explorer) installation:**
 
 Download the Kafka tool from below link based on your OS
 https://www.kafkatool.com/download.html
