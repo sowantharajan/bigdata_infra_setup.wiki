@@ -24,6 +24,7 @@ We will use “Apache Kafka binaries” for installing Apache Kafka.
 Or
 
 Below is the direct link for download Kafka 2.8
+
 https://archive.apache.org/dist/kafka/2.8.0/kafka_2.12-2.8.0.tgz
 
  
