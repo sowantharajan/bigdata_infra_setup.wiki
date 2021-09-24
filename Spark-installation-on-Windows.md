@@ -22,7 +22,7 @@ This above command to know the java version installed on the system.
 
       • In the second drop-down **Choose a package type**, leave the selection **Pre-built for Apache Hadoop 3.2 and later**.
 
-3. Click the spark-3.1.2-bin-hadoop3.2.tgz link.
+3. Click the **spark-3.1.2-bin-hadoop3.2.tgz** link.
 
  Or
 
