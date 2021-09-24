@@ -73,15 +73,17 @@ Download the winutils.exe file for the underlying Hadoop version for the Spark i
 
 1.	Navigate to this URL https://github.com/cdarlint/winutils and inside the bin folder, locate winutils.exe, and click it.
 
-        •	Note: Choose the same version as the package type you choose for the Spark .tgz file you chose in Step 1 “Spark Download” (in my case: hadoop-3.2.0)
+        Note: 
+        Choose the same version as the package type you choose for the Spark .tgz file you chose in Step 1 “Spark Download” (in my case: hadoop-3.2.0).
 
-        •	You need to navigate inside the hadoop-X.X.X folder, and inside the bin folder you will find winutils.exe
+        You need to navigate inside the hadoop-X.X.X folder, and inside the bin folder you will find winutils.exe
  
 2.	Find the Download button on the right side to download the file.
 
-Or
+  Or
 
-If you chose the same version as me (hadoop-3.2.0) here is the direct link: https://github.com/cdarlint/winutils/blob/master/hadoop-3.2.1/bin/winutils.exe
+   If you chose the same version as me (hadoop-3.2.0) here is the direct link: https://github.com/cdarlint/winutils/blob/master/hadoop- 
+   3.2.1/bin/winutils.exe
 
 3. Now, create new folders Hadoop and bin on C: using Windows Explorer or the Command Prompt.
 
@@ -109,10 +111,10 @@ Configuring environment variables in Windows adds the Spark and Hadoop locations
  
 9. Repeat this process for Hadoop and Java.
 
-         •	For Hadoop, the variable name is **HADOOP_HOME** and for the value use the path of the folder you created earlier: C:\hadoop.
+       • For Hadoop, the variable name is **HADOOP_HOME** and for the value use the path of the folder you created earlier: C:\hadoop.
  Add **C:\hadoop\bin** to the Path variable field, but we recommend using **%HADOOP_HOME%\bin**
 
-         •	For Java, the variable name is JAVA_HOME and for the value use the path to your Java JDK directory (in our case it’s C:\Program Files\Java\jdk1.8.0_251).
+       • For Java, the variable name is JAVA_HOME and for the value use the path to your Java JDK directory (in our case it’s C:\Program Files\Java\jdk1.8.0_251).
 
 10. Click OK to close all open windows.
 
