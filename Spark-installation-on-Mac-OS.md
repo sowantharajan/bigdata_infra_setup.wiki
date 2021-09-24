@@ -53,8 +53,10 @@ _`==> Downloading https://www.apache.org/dyn/closer.lua?path=spark/spark-2.2.0/s
 _`==> Best Mirror http://www-eu.apache.org/dist/spark/spark-2.2.0/spark-2.2.0-bin-`_
 _`######################################################################## 100.0%`_
 _`? /usr/local/Cellar/apache-spark/3.1.2: 1,318 files, 221.5MB, built in 12 minutes 8 seconds`_
-_`STEP 3: Verifying installation`_
-_`To verify if the installation is successful, run the spark using the following command in Terminal:`_
+
+## **STEP 3: Verifying installation**
+
+To verify if the installation is successful, run the spark using the following command in Terminal:
 
 **_`$ spark-shell`_**
 
