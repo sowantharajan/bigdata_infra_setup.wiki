@@ -42,7 +42,7 @@ This above command to know the java version installed on the system.
 
 3. Next, open a command line and enter the following command:
 
-       _`certutil -hashfile C:\Users\User\Downloads\spark-3.1.2-bin-hadoop3.2.tgz SHA512`_
+       `certutil -hashfile C:\Users\User\Downloads\spark-3.1.2-bin-hadoop3.2.tgz SHA512`
 
 4. Change the User to your username. The system displays a long alphanumeric code, along with the message Certutil: -hashfile completed successfully.
 
