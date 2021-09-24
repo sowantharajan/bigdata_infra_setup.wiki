@@ -93,21 +93,21 @@ Download the winutils.exe file for the underlying Hadoop version for the Spark i
 
 Configuring environment variables in Windows adds the Spark and Hadoop locations to your system PATH. It allows you to run the Spark shell directly from a command prompt window.
 
-1. Click Start and type environment.
+1. Click **Start** and type environment.
 
-2. Select the result labeled Edit the system environment variables.
+2. Select the result labeled **Edit the system environment variables**.
 
-3. A System Properties dialog box appears. In the lower-right corner, click Environment Variables and then click New in the next window.
+3. A System Properties dialog box appears. In the lower-right corner, click **Environment Variables** and then click **New** in the next window.
  
-4. For Variable Name type SPARK_HOME.
+4. For Variable Name type **SPARK_HOME**.
 
-5. For Variable Value type C:\Spark\spark-3.1.2-bin-hadoop3.2 and click OK. If you changed the folder path, use that one instead.
+5. For Variable Value type **C:\Spark\spark-3.1.2-bin-hadoop3.2** and click OK. If you changed the folder path, use that one instead.
  
-6. In the top box, click the Path entry, then click Edit. Be careful with editing the system path. Avoid deleting any entries already on the list.
+6. In the top box, click the **Path** entry, then click **Edit**. Be careful with editing the system path. Avoid deleting any entries already on the list.
  
-7. You should see a box with entries on the left. On the right, click New.
+7. You should see a box with entries on the left. On the right, click **New**.
 
-8. The system highlights a new line. Enter the path to the Spark folder C:\Spark\spark-3.1.2-bin-hadoop3.2\bin. We recommend using %SPARK_HOME%\bin to avoid possible issues with the path.
+8. The system highlights a new line. Enter the path to the Spark folder **C:\Spark\spark-3.1.2-bin-hadoop3.2\bin**. We recommend using **%SPARK_HOME%\bin** to avoid possible issues with the path.
  
 9. Repeat this process for Hadoop and Java.
 
@@ -122,12 +122,15 @@ Note: Star by restarting the Command Prompt to apply changes. If that doesn't wo
 
 ## **Step 8: Launch Spark**
 
-1. Open a new command-prompt window using the right-click and Run as administrator:
+1. Open a new command-prompt window using the right-click and **Run as administrator**:
 2. To start Spark, enter:
-C:\Spark\spark-3.1.2-bin-hadoop3.2\bin\spark-shell
-If you set the environment path correctly, you can type spark-shell to launch Spark.
-3. The system should display several lines indicating the status of the application. You may get a Java pop-up. Select Allow access to continue.
-Finally, the Spark logo appears, and the prompt displays the Scala shell.
+
+`C:\Spark\spark-3.1.2-bin-hadoop3.2\bin\spark-shell`
+
+If you set the environment path correctly, you can type **spark-shell** to launch Spark.
+
+3. The system should display several lines indicating the status of the application. You may get a Java pop-up. Select** Allow access** to continue.
+Finally, the Spark logo appears, and the prompt displays the **Scala shell**.
  
 
 4.  Run below command to check the execution which will return the string “Hello World”
@@ -135,9 +138,11 @@ Finally, the Spark logo appears, and the prompt displays the Scala shell.
        _`val s = "hello world"`_
 
  
-5. Open a web browser and navigate to http://localhost:4040/.
-6. You can replace localhost with the name of your system.
-7. You should see an Apache Spark shell Web UI. The example below shows the Executors page.
+5. Open a web browser and navigate to **http://localhost:4040/**
+
+6. You can replace **localhost** with the name of your system.
+
+7. You should see an Apache Spark shell Web UI. The example below shows the **Executors** page.
  
 8. To exit Spark and close the Scala shell, press ctrl-d in the command-prompt window.
 
