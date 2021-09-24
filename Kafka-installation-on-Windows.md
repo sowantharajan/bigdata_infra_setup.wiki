@@ -14,7 +14,7 @@ Follow the below steps to do the Kafka setup in your Windows machine:
 Make sure you installed JAVA 8 SDK on your system by using this command --> java -version 
 This above command to know the java version installed on the system.
 
-**STEP 1:** ## Go to Apache Kafka official download page:
+## **STEP 1:** Go to Apache Kafka official download page:
 
 (https://kafka.apache.org/downloads) and download the binaries.
 We will use “Apache Kafka binaries” for installing Apache Kafka.
@@ -23,7 +23,7 @@ Below is the direct link for download Kafka 2.8
 https://archive.apache.org/dist/kafka/2.8.0/kafka_2.12-2.8.0.tgz
 
  
-**STEP 2:**  ## Create Data folder for Zookeeper and Apache Kafka:
+## **STEP 2:** Create Data folder for Zookeeper and Apache Kafka:
 
 Create “data” folder and Kafka / Zookeeper directories inside data folder
 
