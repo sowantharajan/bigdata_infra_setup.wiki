@@ -1,6 +1,7 @@
 ## **1) Kafka Tool (Offset explorer) installation:**
 
 Download the Kafka tool from below link based on your OS
+
 https://www.kafkatool.com/download.html
 
 This tool would be more useful to explore the Kafka and data as a UI tool.
