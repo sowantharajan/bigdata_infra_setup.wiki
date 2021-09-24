@@ -21,7 +21,7 @@ We will use “Apache Kafka binaries” for installing Apache Kafka.
 Download and Install Apache Kafka Binaries. Below is the direct link for download Kafka 2.8
 https://archive.apache.org/dist/kafka/2.8.0/kafka_2.12-2.8.0.tgz
 
- 
+ ![Kafka_download_page](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/kafka_1.png)
 
 **STEP 2**: Extract the contents:
 A Kafka 'tar' file will be downloaded. Move to the downloaded Kafka directory. 
