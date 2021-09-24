@@ -132,7 +132,7 @@ If you set the environment path correctly, you can type **spark-shell** to launc
 
 3. The system should display several lines indicating the status of the application. You may get a Java pop-up.
 
-Select ** Allow access** to continue.
+Select **Allow access** to continue.
 
 Finally, the Spark logo appears, and the prompt displays the **Scala shell**.
  
