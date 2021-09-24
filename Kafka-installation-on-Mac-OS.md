@@ -116,7 +116,7 @@ Run below commands and ensure that you are able to create the Kafka topic
 
 Command for creating Kafka topic:
 
-**_~$ bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic demo-topic_**
+**`~$ bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic demo-topic`**
 
 Command for listing our created Kafka topics:
 
