@@ -34,7 +34,7 @@ If you see the instructions for using the command printed, it means that the set
 
 **STEP 4**: If the required java version is not installed or java is not yet installed, then use the brew command as: 'brew tap caskroom/versions', then use 'brew cask install java8' and java8 will start installing. It will ask: 'brew cask install java8', press enter.
 
-**STEP 5**: java8 will be installed on the system. Use **_`'java-version'`_** to check again.
+**STEP 5**: java8 will be installed on the system. Use **`java -version`** to check again.
 
 Navigate to root of Apache Kafka folder and open a Terminal. Or Open a Terminal and navigate to the root directory of Apache Kafka.
 
