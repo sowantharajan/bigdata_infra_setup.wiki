@@ -57,8 +57,10 @@ And make sure zookeeper started successfully like below
  
 ## **STEP 5:**  **Start Apache Kafka**
 
-The zookeeper window should not be closed to work with Kafka. Open another window for running below command to start Kafka server
+The zookeeper window should not be closed to work with Kafka. Open another window for running below command to start Kafka server.
+
 Finally, time to start Apache Kafka from command prompt. Run kafka-server-start.bat command with kafka config/server.properties configuration file.
+
 This will start our Apache Kafka successfully.
  
 **command:**
