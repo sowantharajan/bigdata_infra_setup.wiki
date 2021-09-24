@@ -8,7 +8,7 @@
 
 This guide will show you how to install Apache Spark on Windows and test the installation.
 
-Please follow that [Mac Prerequisite document](https://github.com/sowantharajan/bigdata_infra_setup/wiki/Prerequisite-for-Mac-OS) if you don’t have JAVA, Homebrew or xcode-select in your machine.
+Please follow that [Mac Prerequisite document](https://github.com/sowantharajan/bigdata_infra_setup/wiki/Prerequisite-for-Mac-OS) if you don’t have JAVA or Homebrew or xcode-select in your machine.
 
 ## **STEP 1: Install Scala**
 
