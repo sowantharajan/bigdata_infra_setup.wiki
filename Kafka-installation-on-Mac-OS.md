@@ -46,19 +46,19 @@ _`bin config libs LICENSE logs NOTICE site-docs`_
 
 Apache Kafka depends on Zookeeper for cluster management. Hence, prior to starting Kafka, Zookeeper has to be started. There is no need to explicitly install Zookeeper, as it comes included with Apache Kafka.
 
-Step1: Create a new directory 'data' under the kafka_directory. Use the command 'mkdir data' to do so.
+**Step1:** Create a new directory 'data' under the kafka_directory. Use the command 'mkdir data' to do so.
 
-Step2: Within the data directory, make two new directories: 'zookeeper' and 'kafka'.
+**Step2:** Within the data directory, make two new directories: 'zookeeper' and 'kafka'.
 
-Step3: Open the 'config' directory placed within the kafka_directory using the command 'nano config/zookeeper.properties'.
+**Step3: **Open the 'config' directory placed within the kafka_directory using the command 'nano config/zookeeper.properties'.
 
-Step4: Edit the value of 'datadir' by placing the address of the newly created zookeeper directory. Save the file and exit.
+**Step4:** Edit the value of 'datadir' by placing the address of the newly created zookeeper directory. Save the file and exit.
 
-Step5: Type 'ls data/zookeeper' on the window. A new directory 'version-2' will appear in the list. It means the zookeeper is started successfully.
+**Step5:** Type 'ls data/zookeeper' on the window. A new directory 'version-2' will appear in the list. It means the zookeeper is started successfully.
 
-Step6: Now, open 'server.properties' file to begin the Kafka server. Use the command: 'nano config/server.properties' to open the file.
+**Step6:** Now, open 'server.properties' file to begin the Kafka server. Use the command: 'nano config/server.properties' to open the file.
 
-Step7: Edit the value of log.dirs by placing the address of the newly created kafka folder from the forepath. Save the file and exit.
+**Step7:** Edit the value of log.dirs by placing the address of the newly created kafka folder from the forepath. Save the file and exit.
 
 From the root of Apache Kafka, run the following command to start Zookeeper :
 
