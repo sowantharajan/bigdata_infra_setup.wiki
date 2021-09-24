@@ -8,7 +8,7 @@
 
 This guide will show you how to install Apache Spark on Windows and test the installation.
 
-Please follow that Mac Prerequisite document if you don’t have JAVA, Homebrew or xcode-select in your machine.
+Please follow that [Mac Prerequisite document](https://github.com/sowantharajan/bigdata_infra_setup/wiki/Prerequisite-for-Mac-OS) if you don’t have JAVA, Homebrew or xcode-select in your machine.
 
 ## **STEP 1: Install Scala**
 
@@ -85,27 +85,24 @@ _`scala>`_
 We have successfully installed Apache Spark on Mac OS.
 
 Finally, the Spark logo appears, and the prompt displays the Scala shell.
- 
+
+![Spark Scala shell](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/spark_1.png)
 
 Run below command to check the execution which will return the string “Hello World”
 
 **`val s = "hello world"`**
 
- 
+![Spark Scala helloworld](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/spark_2.png)
 
 Just try it in your browser
-1. Open a web browser and navigate to http://localhost:4040/.
-2. You can replace localhost with the name of your system.
+1. Open a web browser and navigate to **http://localhost:4040/**
+2. You can replace **localhost** with the name of your system.
 3. You should see an Apache Spark shell Web UI. The example below shows the Executors page.
- 
+
+![Spark UI](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/spark_3.png) 
 
 You can download Apache Spark from official website manually like Kafka setup and follow those instructions instead of Homebrew commands.
 
 ## **Conclusion:**
 
 That is all for installing Apache Spark on Mac. We will see the real use cases of the Apache Spark in our demo session on 4th Oct, 2021.
-
-
-
-
-
