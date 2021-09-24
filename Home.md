@@ -1,10 +1,12 @@
-Welcome to the bigdata_infra_setup wiki!
+Welcome to the Big Data Infrastructure setup wiki!
+
+Please follow the below pages installation steps based on your OS.
+
+[Prerequisite for Mac OS](https://github.com/sowantharajan/bigdata_infra_setup/wiki/Prerequisite-for-Mac-OS)
 
 [Kafka installation on Mac OS](https://github.com/sowantharajan/bigdata_infra_setup/wiki/Kafka-installation-on-Mac-OS)
 
 [Kafka installation on Windows](https://github.com/sowantharajan/bigdata_infra_setup/wiki/Kafka-installation-on-Windows)
-
-[Prerequisite for Mac OS](https://github.com/sowantharajan/bigdata_infra_setup/wiki/Prerequisite-for-Mac-OS)
 
 [Spark installation on Mac OS](https://github.com/sowantharajan/bigdata_infra_setup/wiki/Spark-installation-on-Mac-OS)
 
