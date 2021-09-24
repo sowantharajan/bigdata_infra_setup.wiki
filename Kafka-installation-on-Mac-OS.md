@@ -42,7 +42,7 @@ Navigate to root of Apache Kafka folder and open a Terminal. Or Open a Terminal 
 
 _`bin config libs LICENSE logs NOTICE site-docs`_
 
-**## Start Zookeeper**
+## **Start Zookeeper**
 
 Apache Kafka depends on Zookeeper for cluster management. Hence, prior to starting Kafka, Zookeeper has to be started. There is no need to explicitly install Zookeeper, as it comes included with Apache Kafka.
 
@@ -120,7 +120,7 @@ Command for creating Kafka topic:
 
 Command for listing our created Kafka topics:
 
-**`_~$ bin/kafka-topics.sh --list --zookeeper localhost:2181_`**
+**`~$ bin/kafka-topics.sh --list --zookeeper localhost:2181`**
 
 ## **Conclusion**
 
