@@ -30,7 +30,7 @@ This above command to know the java version installed on the system.
 
  https://www.apache.org/dyn/closer.lua/spark/spark-3.1.2/spark-3.1.2-bin-hadoop3.2.tgz
 
- 
+ ![spark_download_page](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/spark_w1.png)
 
 4. A page with a list of mirrors loads where you can see different servers to download from. Pick any from the list and save the file to your Downloads folder.
 
