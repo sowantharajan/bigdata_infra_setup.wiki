@@ -89,7 +89,7 @@ Finally, the Spark logo appears, and the prompt displays the Scala shell.
 
 Run below command to check the execution which will return the string “Hello World”
 
-**val s = "hello world"**
+**`val s = "hello world"`**
 
  
 
