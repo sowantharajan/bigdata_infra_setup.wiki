@@ -53,5 +53,4 @@ _`Password:`_
 _`==> installer: Package name is JDK 8 Update 144`_
 _`==> installer: Upgrading at base path /`_
 _`==> installer: The upgrade was successful.`_
-
 _`? java was successfully installed!`_
