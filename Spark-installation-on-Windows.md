@@ -18,17 +18,17 @@ This above command to know the java version installed on the system.
 
 2. Under the Download Apache Spark heading, there are two drop-down menus. Use the current latest version.
 
-  • In our case, in Choose a Spark release drop-down menu select 3.1.2(Jun 01 2021).
+      • In our case, in Choose a Spark release drop-down menu select 3.1.2(Jun 01 2021).
 
-  • In the second drop-down Choose a package type, leave the selection Pre-built for Apache Hadoop 3.2 and later.
+      • In the second drop-down Choose a package type, leave the selection Pre-built for Apache Hadoop 3.2 and later.
 
 3. Click the spark-3.1.2-bin-hadoop3.2.tgz link.
 
-Or
+      Or
 
-Below is the direct link for download Spark latest 3.1.2
+      Below is the direct link for download Spark latest 3.1.2
 
-https://www.apache.org/dyn/closer.lua/spark/spark-3.1.2/spark-3.1.2-bin-hadoop3.2.tgz
+      https://www.apache.org/dyn/closer.lua/spark/spark-3.1.2/spark-3.1.2-bin-hadoop3.2.tgz
 
  
 
