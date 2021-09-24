@@ -17,7 +17,9 @@ This above command to know the java version installed on the system.
 1. Open a browser and navigate to https://spark.apache.org/downloads.html
 
 2. Under the Download Apache Spark heading, there are two drop-down menus. Use the current latest version.
+
 •	In our case, in Choose a Spark release drop-down menu select 3.1.2(Jun 01 2021).
+
 •	In the second drop-down Choose a package type, leave the selection Pre-built for Apache Hadoop 3.2 and later.
 
 3. Click the spark-3.1.2-bin-hadoop3.2.tgz link.
@@ -51,7 +53,9 @@ _`certutil -hashfile C:\Users\User\Downloads\spark-3.1.2-bin-hadoop3.2.tgz SHA51
 
 Installing Apache Spark involves extracting the downloaded file to the desired location.
 
-1. Create a new folder named Spark in the root of your C: drive. From a command line, enter the following:
+1. Create a new folder named Spark in the root of your C: drive.
+
+From a command line, enter the following:
 
 _`cd \`_
 
@@ -68,33 +72,50 @@ _`mkdir Spark`_
 Download the winutils.exe file for the underlying Hadoop version for the Spark installation you downloaded.
 
 1.	Navigate to this URL https://github.com/cdarlint/winutils and inside the bin folder, locate winutils.exe, and click it.
+
 •	Note: Choose the same version as the package type you choose for the Spark .tgz file you chose in Step 1 “Spark Download” (in my case: hadoop-3.2.0)
+
 •	You need to navigate inside the hadoop-X.X.X folder, and inside the bin folder you will find winutils.exe
  
 2.	Find the Download button on the right side to download the file.
+
 Or
+
 If you chose the same version as me (hadoop-3.2.0) here is the direct link: https://github.com/cdarlint/winutils/blob/master/hadoop-3.2.1/bin/winutils.exe
 
 3. Now, create new folders Hadoop and bin on C: using Windows Explorer or the Command Prompt.
+
 4. Copy the winutils.exe file from the Downloads folder to C:\hadoop\bin.
-Step 7: Configure Environment Variables
+
+## **Step 7: Configure Environment Variables**
+
 Configuring environment variables in Windows adds the Spark and Hadoop locations to your system PATH. It allows you to run the Spark shell directly from a command prompt window.
+
 1. Click Start and type environment.
+
 2. Select the result labeled Edit the system environment variables.
+
 3. A System Properties dialog box appears. In the lower-right corner, click Environment Variables and then click New in the next window.
  
 4. For Variable Name type SPARK_HOME.
+
 5. For Variable Value type C:\Spark\spark-3.1.2-bin-hadoop3.2 and click OK. If you changed the folder path, use that one instead.
  
 6. In the top box, click the Path entry, then click Edit. Be careful with editing the system path. Avoid deleting any entries already on the list.
  
 7. You should see a box with entries on the left. On the right, click New.
+
 8. The system highlights a new line. Enter the path to the Spark folder C:\Spark\spark-3.1.2-bin-hadoop3.2\bin. We recommend using %SPARK_HOME%\bin to avoid possible issues with the path.
  
 9. Repeat this process for Hadoop and Java.
-•	For Hadoop, the variable name is HADOOP_HOME and for the value use the path of the folder you created earlier: C:\hadoop. Add C:\hadoop\bin to the Path variable field, but we recommend using %HADOOP_HOME%\bin.
+
+•	For Hadoop, the variable name is **HADOOP_HOME** and for the value use the path of the folder you created earlier: C:\hadoop.
+ Add **C:\hadoop\bin** to the Path variable field, but we recommend using **%HADOOP_HOME%\bin**
+
 •	For Java, the variable name is JAVA_HOME and for the value use the path to your Java JDK directory (in our case it’s C:\Program Files\Java\jdk1.8.0_251).
+
 10. Click OK to close all open windows.
+
 Note: Star by restarting the Command Prompt to apply changes. If that doesn't work, you will need to reboot the system.
 
 ## **Step 8: Launch Spark**
