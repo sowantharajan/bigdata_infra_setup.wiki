@@ -116,7 +116,7 @@ which indicates the Kafka server is successfully installed on the system.
 
 
 **Note: If you want to use Brew for the setup, Please refer the [Kafka Mac Brew](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/Kafka_Mac_Brew.txt) text file.**
-**If you want to understand the basic setup in Windows, Please refer [Kafka on Windows](https://github.com/sowantharajan/bigdata_infra_setup/wiki/Kafka-installation-on-Windows) page**
+**If you want to understand the basic setup in Windows, Please refer [Kafka installation on Windows](https://github.com/sowantharajan/bigdata_infra_setup/wiki/Kafka-installation-on-Windows) page**
 
 Run below commands and ensure that you are able to create the Kafka topic
 
