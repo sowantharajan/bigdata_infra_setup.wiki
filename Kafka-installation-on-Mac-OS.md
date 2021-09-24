@@ -10,7 +10,9 @@ Next, an application can consume messages from one or multiple categories.
 
 **Prerequisite:** 
 Install JAVA 8 SDK
+
 Make sure you installed JAVA 8 SDK on your system by using this command -->  **`java -version`**
+
 This above command to know the java version installed on the system.
 
 **STEP 1**: Go to Apache Kafka official download page:
@@ -24,12 +26,16 @@ https://archive.apache.org/dist/kafka/2.8.0/kafka_2.12-2.8.0.tgz
  ![Kafka_download_page](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/kafka_1.png)
 
 **STEP 2**: Extract the contents:
+
 A Kafka 'tar' file will be downloaded. Move to the downloaded Kafka directory. 
 Untar or uncompress the directory by using the command: 'tar -xvf '.
 
-**STEP 3**: Use the 'ls' command to
- view the untar file. Now, move into the .
+**STEP 3**: Use the 'ls' command to view the untar file. 
+
+Now, move into the .
+
 To test, use 'bin/kafka-topics.sh'. 
+
 If you see the instructions for using the command printed, it means that the setup is working.
 
 **STEP 4**: If the required java version is not installed or java is not yet installed, then use the brew command as: 'brew tap caskroom/versions', then use 'brew cask install java8' and java8 will start installing. It will ask: 'brew cask install java8', press enter.
@@ -72,7 +78,7 @@ _`[2021-22-09 15:18:36,556] INFO Reading configuration from: config/zookeeper.pr
 _`[2021-22-09 15:18:36,650] INFO Server environment:zookeeper.version=3.4.10-39d3a4f269333c922ed3db283be479f9deacaa0f, built on 03/23.6.07 10:13 GMT (org.apache.zookeeper.server.ZooKeeperServer)`_
 _`[2021-22-09 15:18:36,650] INFO Server environment:host.name=192.168.0.104 (org.apache.zookeeper.server.ZooKeeperServer)`_
 
-Based on the above command, If the port value=2181 is achieved without any error like above, it means the zookeeper is successfully started. Otherwise, if some other application is bound to 2181, 'address in use' error will be thrown.
+Based on the above command, If the port value=**2181** is achieved without any error like above, it means the zookeeper is successfully started. Otherwise, if some other application is bound to 2181, 'address in use' error will be thrown.
 
 
 
@@ -124,6 +130,6 @@ Command for listing our created Kafka topics:
 
 ## **Conclusion**
 
-we have successfully learnt to install Apache Kafka on Mac and start Kafka along with Zookeeper. 
+We have successfully learnt to install Apache Kafka on Mac and start Kafka along with Zookeeper. 
 Time to understand real use cases of the Apache Kafka in our demo session on 4th Oct, 2021.
 
