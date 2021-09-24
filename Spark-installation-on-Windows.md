@@ -46,7 +46,7 @@ This above command to know the java version installed on the system.
 
 4. Change the User to your username. The system displays a long alphanumeric code, along with the message **Certutil: -hashfile completed successfully**.
 
-![spark_download_page](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/spark_w2.png)
+![spark_download_verification](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/spark_w2.png)
  
 ## **Step 5: Install Apache Spark**
 
@@ -77,7 +77,7 @@ Download the winutils.exe file for the underlying Hadoop version for the Spark i
 
         You need to navigate inside the hadoop-X.X.X folder, and inside the bin folder you will find winutils.exe
 
-![spark_download_page](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/spark_w3.png)
+![winutils](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/spark_w2_1.png)
  
 2.	Find the Download button on the right side to download the file.
 
@@ -100,24 +100,24 @@ Configuring environment variables in Windows adds the Spark and Hadoop locations
 
 3. A System Properties dialog box appears. In the lower-right corner, click **Environment Variables** and then click **New** in the next window.
 
-![spark_download_page](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/spark_w4.png)
+![env_var](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/spark_w3.png)
  
 4. For Variable Name type **SPARK_HOME**.
 
 5. For Variable Value type **C:\Spark\spark-3.1.2-bin-hadoop3.2** and click OK. If you changed the folder path, use that one instead.
 
-![spark_download_page](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/spark_w5.png)
+![env_var2](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/spark_w4.png)
 
  
 6. In the top box, click the **Path** entry, then click **Edit**. Be careful with editing the system path. Avoid deleting any entries already on the list.
 
-![spark_download_page](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/spark_w6.png)
+![sys_path](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/spark_w5.png)
  
 7. You should see a box with entries on the left. On the right, click **New**.
 
 8. The system highlights a new line. Enter the path to the Spark folder **C:\Spark\spark-3.1.2-bin-hadoop3.2\bin**. We recommend using **%SPARK_HOME%\bin** to avoid possible issues with the path.
  
-![spark_download_page](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/spark_w7.png)
+![spark_home](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/spark_w6.png)
 
 9. Repeat this process for Hadoop and Java.
 
