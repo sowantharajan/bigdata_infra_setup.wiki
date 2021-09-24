@@ -18,9 +18,9 @@ This above command to know the java version installed on the system.
 
 2. Under the Download Apache Spark heading, there are two drop-down menus. Use the current latest version.
 
-•	In our case, in Choose a Spark release drop-down menu select 3.1.2(Jun 01 2021).
+  • In our case, in Choose a Spark release drop-down menu select 3.1.2(Jun 01 2021).
 
-•	In the second drop-down Choose a package type, leave the selection Pre-built for Apache Hadoop 3.2 and later.
+  • In the second drop-down Choose a package type, leave the selection Pre-built for Apache Hadoop 3.2 and later.
 
 3. Click the spark-3.1.2-bin-hadoop3.2.tgz link.
 
@@ -42,7 +42,7 @@ https://www.apache.org/dyn/closer.lua/spark/spark-3.1.2/spark-3.1.2-bin-hadoop3.
 
 3. Next, open a command line and enter the following command:
 
-_`certutil -hashfile C:\Users\User\Downloads\spark-3.1.2-bin-hadoop3.2.tgz SHA512`_
+  _`certutil -hashfile C:\Users\User\Downloads\spark-3.1.2-bin-hadoop3.2.tgz SHA512`_
 
 4. Change the User to your username. The system displays a long alphanumeric code, along with the message Certutil: -hashfile completed successfully.
 
@@ -55,11 +55,11 @@ Installing Apache Spark involves extracting the downloaded file to the desired l
 
 1. Create a new folder named Spark in the root of your C: drive.
 
-From a command line, enter the following:
+ From a command line, enter the following:
 
-_`cd \`_
+  _`cd \`_
 
-_`mkdir Spark`_
+  _`mkdir Spark`_
 
 2. In Explorer, locate the Spark file you downloaded.
 
@@ -73,9 +73,9 @@ Download the winutils.exe file for the underlying Hadoop version for the Spark i
 
 1.	Navigate to this URL https://github.com/cdarlint/winutils and inside the bin folder, locate winutils.exe, and click it.
 
-•	Note: Choose the same version as the package type you choose for the Spark .tgz file you chose in Step 1 “Spark Download” (in my case: hadoop-3.2.0)
+  •	Note: Choose the same version as the package type you choose for the Spark .tgz file you chose in Step 1 “Spark Download” (in my case: hadoop-3.2.0)
 
-•	You need to navigate inside the hadoop-X.X.X folder, and inside the bin folder you will find winutils.exe
+  •	You need to navigate inside the hadoop-X.X.X folder, and inside the bin folder you will find winutils.exe
  
 2.	Find the Download button on the right side to download the file.
 
@@ -109,10 +109,10 @@ Configuring environment variables in Windows adds the Spark and Hadoop locations
  
 9. Repeat this process for Hadoop and Java.
 
-•	For Hadoop, the variable name is **HADOOP_HOME** and for the value use the path of the folder you created earlier: C:\hadoop.
+  •	For Hadoop, the variable name is **HADOOP_HOME** and for the value use the path of the folder you created earlier: C:\hadoop.
  Add **C:\hadoop\bin** to the Path variable field, but we recommend using **%HADOOP_HOME%\bin**
 
-•	For Java, the variable name is JAVA_HOME and for the value use the path to your Java JDK directory (in our case it’s C:\Program Files\Java\jdk1.8.0_251).
+  •	For Java, the variable name is JAVA_HOME and for the value use the path to your Java JDK directory (in our case it’s C:\Program Files\Java\jdk1.8.0_251).
 
 10. Click OK to close all open windows.
 
@@ -130,7 +130,7 @@ Finally, the Spark logo appears, and the prompt displays the Scala shell.
 
 4.  Run below command to check the execution which will return the string “Hello World”
 
-_`val s = "hello world"`_
+  _`val s = "hello world"`_
 
  
 5. Open a web browser and navigate to http://localhost:4040/.
