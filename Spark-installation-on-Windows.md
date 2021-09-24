@@ -111,9 +111,9 @@ Configuring environment variables in Windows adds the Spark and Hadoop locations
  
 9. Repeat this process for Hadoop and Java.
 
-       • For Hadoop, the variable name is **HADOOP_HOME** and for the value use the path of the folder you created earlier: C:\hadoop. Add **C:\hadoop\bin** to the Path variable field, but we recommend using **%HADOOP_HOME%\bin**
+       • For Hadoop, the variable name is HADOOP_HOME and for the value use the path of the folder you created earlier: C:\hadoop. Add C:\hadoop\bin to the Path variable field, but we recommend using %HADOOP_HOME%\bin
 
-       • For Java, the variable name is **JAVA_HOME** and for the value use the path to your Java JDK directory (in our case it’s C:\Program Files\Java\jdk1.8.0_251).
+       • For Java, the variable name is JAVA_HOME and for the value use the path to your Java JDK directory (in our case it’s C:\Program Files\Java\jdk1.8.0_251).
 
 10. Click OK to close all open windows.
 
