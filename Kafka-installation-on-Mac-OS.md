@@ -10,7 +10,7 @@ Next, an application can consume messages from one or multiple categories.
 
 **Prerequisite:** 
 Install JAVA 8 SDK
-Make sure you installed JAVA 8 SDK on your system by using this command --> `_**java -version **_`
+Make sure you installed JAVA 8 SDK on your system by using this command -->  `**java -version**`
 This above command to know the java version installed on the system.
 
 **STEP 1**: Go to Apache Kafka official download page:
@@ -30,7 +30,6 @@ Untar or uncompress the directory by using the command: 'tar -xvf '.
 **STEP 3**: Use the 'ls' command to
  view the untar file. Now, move into the .
 To test, use 'bin/kafka-topics.sh'. 
-
 If you see the instructions for using the command printed, it means that the setup is working.
 
 **STEP 4**: If the required java version is not installed or java is not yet installed, then use the brew command as: 'brew tap caskroom/versions', then use 'brew cask install java8' and java8 will start installing. It will ask: 'brew cask install java8', press enter.
@@ -82,7 +81,7 @@ Based on the above command, If the port value=2181 is achieved without any error
 The zookeeper window should not be closed to work with Kafka.
 Open another Terminal and run the following command from the root of Apache Kafka to start Apache Kafka.
 
-`**~$ bin/kafka-server-start.sh config/server.properties**`
+`~$ bin/kafka-server-start.sh config/server.properties`
 
 
 Following should be the end of trace stating that Kafka server is started.
@@ -102,8 +101,8 @@ _`[2017-12-31 15:52:21,920] INFO Kafka commitId : aaa7af6d4a11b29d (org.apache.k
 
 _`[2017-12-31 15:52:21,922] INFO [KafkaServer id=0] started (kafka.server.KafkaServer)`_
 
-If the output displays 'kafka server started',
-Then do 'ls data/kafka', and the newly created files will be visible, 
+If the output displays '**kafka server started**',
+Then do `'ls data/kafka'`, and the newly created files will be visible, 
 which indicates the Kafka server is successfully installed on the system.
 
 
