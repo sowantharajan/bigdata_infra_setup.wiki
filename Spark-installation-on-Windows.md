@@ -44,7 +44,7 @@ This above command to know the java version installed on the system.
 
        `certutil -hashfile C:\Users\User\Downloads\spark-3.1.2-bin-hadoop3.2.tgz SHA512`
 
-4. Change the User to your username. The system displays a long alphanumeric code, along with the message Certutil: -hashfile completed successfully.
+4. Change the User to your username. The system displays a long alphanumeric code, along with the message _Certutil: -hashfile_ completed successfully.
 
 
 
