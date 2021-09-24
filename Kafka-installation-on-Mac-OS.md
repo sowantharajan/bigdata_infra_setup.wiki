@@ -10,7 +10,7 @@ Next, an application can consume messages from one or multiple categories.
 
 **Prerequisite:** 
 Install JAVA 8 SDK
-Make sure you installed JAVA 8 SDK on your system by using this command -->  `**java -version**`
+Make sure you installed JAVA 8 SDK on your system by using this command -->  **`java -version`**
 This above command to know the java version installed on the system.
 
 **STEP 1**: Go to Apache Kafka official download page:
