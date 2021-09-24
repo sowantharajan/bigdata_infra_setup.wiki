@@ -2,7 +2,8 @@
 
 Kindly skip below steps if you already installed in your machine
 
-**Install Homebrew**
+## **Install Homebrew**
+
 Open Terminal. Run the following command in Terminal:
 
 `$ /usr/bin/ruby -e “$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)”`
@@ -52,4 +53,5 @@ _`Password:`_
 _`==> installer: Package name is JDK 8 Update 144`_
 _`==> installer: Upgrading at base path /`_
 _`==> installer: The upgrade was successful.`_
+
 _`? java was successfully installed!`_
