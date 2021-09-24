@@ -1,16 +1,12 @@
 # **Install Apache Kafka on Windows**
 
 ## **Kafka Introduction:**
+* Apache Kafka is a distributed publish-subscribe messaging system as well as streaming platform. 
+* It has a robust queue that can accept large amounts of message data. 
+* With Kafka, applications can write and read data to topics. A topic acts as a category for labeling data. 
+* An application can consume messages from one or multiple categories(topics).
 
-Apache Kafka is a distributed publish-subscribe messaging system as well as streaming platform.
- 
-It has a robust queue that can accept large amounts of message data. 
-
-With Kafka, applications can write and read data to topics. A topic acts as a category for labeling data. 
-
-Next, an application can consume messages from one or multiple categories.
-
-Follow the below steps to do the Kafka setup in your Windows machine:
+## **Follow the below steps to do the Kafka setup in your Windows machine:**
 
 **Prerequisite:** Install JAVA 8 SDK
 
