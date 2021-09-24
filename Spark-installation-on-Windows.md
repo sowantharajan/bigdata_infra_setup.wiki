@@ -82,8 +82,8 @@ Download the winutils.exe file for the underlying Hadoop version for the Spark i
 
   Or
 
-   If you chose the same version as me (hadoop-3.2.0) here is the direct link: https://github.com/cdarlint/winutils/blob/master/hadoop- 
-   3.2.1/bin/winutils.exe
+   If you chose the same version as me (hadoop-3.2.0) here is the direct link: 
+   https://github.com/cdarlint/winutils/blob/master/hadoop3.2.1/bin/winutils.exe
 
 3. Now, create new folders Hadoop and bin on C: using Windows Explorer or the Command Prompt.
 
