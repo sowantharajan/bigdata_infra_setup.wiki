@@ -1,4 +1,4 @@
-**# Welcome to the Big Data Infrastructure setup wiki!**
+# **Welcome to the Big Data Infrastructure setup wiki!**
 
 Please follow the below pages installation steps based on your OS.
 
