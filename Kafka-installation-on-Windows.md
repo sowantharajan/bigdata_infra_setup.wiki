@@ -9,7 +9,7 @@ Next, an application can consume messages from one or multiple categories.
 
 Follow the below steps to do the Kafka setup in your Windows machine:
 
-## **Prerequisite:** Install JAVA 8 SDK
+**Prerequisite:** Install JAVA 8 SDK
 
 Make sure you installed JAVA 8 SDK on your system by using this command --> java -version 
 This above command to know the java version installed on the system.
@@ -43,9 +43,9 @@ e.g, Go to config folder in Apache Kafka and edit “server.properties” using 
 
 Now time to start zookeeper from command prompt. Change your directory to your Kafka binary path and execute zookeeper-server-start.bat command with config/zookeeper.Properties configuration file.
  
-Commands:
+**Commands:**
 
-C:\Users\User\kafka_2.12-2.8.0>.\bin\windows\zookeeper-server-start.bat .\config\zookeeper.properties
+`C:\Users\User\kafka_2.12-2.8.0>.\bin\windows\zookeeper-server-start.bat .\config\zookeeper.properties`
 
 Based on the above command, If the port value=2181 is achieved without any error like above, it means the zookeeper is successfully started. Otherwise, if some other application is bound to 2181, 'address in use' error will be thrown.
 And make sure zookeeper started successfully like below
@@ -56,9 +56,9 @@ The zookeeper window should not be closed to work with Kafka. Open another windo
 Finally, time to start Apache Kafka from command prompt. Run kafka-server-start.bat command with kafka config/server.properties configuration file.
 This will start our Apache Kafka successfully.
  
-commands:
+**commands:**
 
-C:\Users\User\kafka_2.12-2.8.0>.\bin\windows\kafka-server-start.bat .\config\server.properties
+`C:\Users\User\kafka_2.12-2.8.0>.\bin\windows\kafka-server-start.bat .\config\server.properties`
 
 And make sure Kafka server started successfully like below
  
@@ -66,13 +66,13 @@ And make sure Kafka server started successfully like below
 
 Run below commands and ensure that you are able to create the Kafka topic
 
-Command for creating Kafka topic:
+**Command for creating Kafka topic:**
 
-.\bin\windows\kafka-topics.bat --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic demo-topic
+**`.\bin\windows\kafka-topics.bat --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic demo-topic`**
 
-Command for listing our created Kafka topics:
+**Command for listing our created Kafka topics:**
 
-.\bin\windows\kafka-topics.bat --list --zookeeper localhost:2181
+**`.\bin\windows\kafka-topics.bat --list --zookeeper localhost:2181`**
 
 ## **Conclusion**
 
