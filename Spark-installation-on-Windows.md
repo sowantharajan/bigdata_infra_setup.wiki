@@ -123,13 +123,17 @@ Note: Star by restarting the Command Prompt to apply changes. If that doesn't wo
 ## **Step 8: Launch Spark**
 
 1. Open a new command-prompt window using the right-click and **Run as administrator**:
+
 2. To start Spark, enter:
 
-`C:\Spark\spark-3.1.2-bin-hadoop3.2\bin\spark-shell`
+  `C:\Spark\spark-3.1.2-bin-hadoop3.2\bin\spark-shell`
 
 If you set the environment path correctly, you can type **spark-shell** to launch Spark.
 
-3. The system should display several lines indicating the status of the application. You may get a Java pop-up. Select** Allow access** to continue.
+3. The system should display several lines indicating the status of the application. You may get a Java pop-up.
+
+Select ** Allow access** to continue.
+
 Finally, the Spark logo appears, and the prompt displays the **Scala shell**.
  
 
