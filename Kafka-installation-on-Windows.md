@@ -26,34 +26,44 @@ Below is the direct link for download Kafka 2.8
 
 https://archive.apache.org/dist/kafka/2.8.0/kafka_2.12-2.8.0.tgz
 
+![Kafka_download_page](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/kafka_1.png)
  
 ## **STEP 2:** Create Data folder for Zookeeper and Apache Kafka:
 
 Create “data” folder and Kafka / Zookeeper directories inside data folder
 
- 
+![data_folder_creation1](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/kafka_2.png)
 
+![data_folder_creation2](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/kafka_3.png)
  
 ## **STEP 3:**  Change the default configuration value
 
 Update zookeeper data directory path in “config/zookeeper.Properties” configuration file.
 
- 
+![z_config_changes](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/kafka_4.png) 
 
 Update Apache Kafka log file path in “config/server.properties” configuration file.
 
 e.g, Go to config folder in Apache Kafka and edit “server.properties” using any text editor.
+
+![server_config_changes](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/kafka_5.png)
  
 ## **STEP 4:**  Start Zookeeper
 
 Now time to start zookeeper from command prompt. Change your directory to your Kafka binary path and execute zookeeper-server-start.bat command with config/zookeeper.Properties configuration file.
+
+![z_start](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/kafka_6.png)
  
+
 **Command:**
 
 `C:\Users\User\kafka_2.12-2.8.0>.\bin\windows\zookeeper-server-start.bat .\config\zookeeper.properties`
 
 Based on the above command, If the port value=**2181** is achieved without any error like above, it means the zookeeper is successfully started. Otherwise, if some other application is bound to 2181, 'address in use' error will be thrown.
 And make sure zookeeper started successfully like below
+
+![z_success](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/kafka_7.png)
+ 
  
 ## **STEP 5:**  **Start Apache Kafka**
 
@@ -62,6 +72,9 @@ The zookeeper window should not be closed to work with Kafka. Open another windo
 Finally, time to start Apache Kafka from command prompt. Run kafka-server-start.bat command with kafka config/server.properties configuration file.
 
 This will start our Apache Kafka successfully.
+
+![server_start](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/kafka_8.png)
+ 
  
 **command:**
 
@@ -69,7 +82,8 @@ This will start our Apache Kafka successfully.
 
 And make sure Kafka server started successfully like below
  
-
+![server_success](https://github.com/sowantharajan/bigdata_infra_setup/blob/main/images/kafka_9.png)
+ 
 
 Run below commands and ensure that you are able to create the Kafka topic
 
